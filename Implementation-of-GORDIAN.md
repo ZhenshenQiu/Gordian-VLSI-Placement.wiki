@@ -2,6 +2,9 @@
 GORDIAN: VLSI Placement by Quadratic Programming and Slicing Optimization, Jurgen M. Kleinhans, Georg Sigl, Frank M. Johannes, and Kurt J. Antreich, Senior Member, IEEE IEEE TRANSACTIONS ON COMPUTER-AIDED DESIGN, VOL. IO, NO. 3, MARCH 1991
 
 #Placement of 1600 modules
+##Goal
+Input the Netlist of 1600 modules with different size and IO port.
+Output the placement of all modules in one square region.
 ##level 1
 ![](https://github.com/ZhenshenQiu/Gordian-VLSI-Placement/blob/master/Figs/f1.png)
 ##level 3
