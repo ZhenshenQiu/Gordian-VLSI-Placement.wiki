@@ -10,7 +10,10 @@ GORDIAN: VLSI Placement by Quadratic Programming and Slicing Optimization, Jurge
 ![](https://github.com/ZhenshenQiu/Gordian-VLSI-Placement/blob/master/Figs/f3.png)
 
 ## Evaluation
-Wire length and CPU time usage.
+Wire length and CPU time usage for each level.
+According to the result, the wire length tends to constant and the CPU time usage is around 16 minutes for each level's calculation.
+Testing machine:
+Dell Xps, CPU: 2GZ.
 ![](https://github.com/ZhenshenQiu/Gordian-VLSI-Placement/blob/master/Figs/f4.png)
 
 #How to improve
