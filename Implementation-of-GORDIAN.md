@@ -9,5 +9,9 @@ GORDIAN: VLSI Placement by Quadratic Programming and Slicing Optimization, Jurge
 ##final result
 ![](https://github.com/ZhenshenQiu/Gordian-VLSI-Placement/blob/master/Figs/f3.png)
 
+## Evaluation
+Wire length and CPU time usage.
+![](https://github.com/ZhenshenQiu/Gordian-VLSI-Placement/blob/master/Figs/f4.png)
+
 #How to improve
-The result depends on how you partition the region for each level. I simply partition the region by the weight of the modules. There exists some excellent partition algorithms such as Min-Cut, which can give a more optimal placement result.
+Using the slicing tree is a smart way to do the floor planning, which is flexible and portable, and can always get a final unique gordian result in each case. The only problem remain is how to partition each sub-region efficiently. In this case, I partition each region at the average position of all included modules, but it seems that the result is still not so even. There exists some excellent partition algorithms such as Min-Cut, which can give a more optimal placement result.
